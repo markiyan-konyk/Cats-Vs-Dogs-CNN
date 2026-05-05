@@ -1,0 +1,24 @@
+# build outputs
+*.exe
+*.o
+*.obj
+
+# python
+__pycache__/
+*.pyc
+
+# editor / tooling state
+.claude/
+.vscode/
+.idea/
+
+# raw + preprocessed data (too big for git, see README)
+data/Cats/*
+data/Dogs/*
+!data/Cats/.gitkeep
+!data/Dogs/.gitkeep
+mod_data/*.bin
+
+# stale leftover artifacts from earlier experiments
+training.npy
+testing.npy
